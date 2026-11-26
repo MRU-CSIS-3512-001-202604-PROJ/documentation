@@ -99,6 +99,7 @@ This bundle covers the non-negotiable technical requirements for the project to 
 - [ ] I believe you have made a "reasonable attempt" at completing at least the Administrative Portal. I'll use my best judgement and your Git history to help me determine this if necessary.
   - _To be plain about one case: a repository whose entire history is one or two large code dumps in the final few days is not a reasonable attempt, regardless of what the code does. Build this over the term._
 - [ ] `submission-checklist.md` is submitted and accurately completed. (See Honesty Clause above.)
+  - _[2026-11-27] "Accurately completed" means the checklist is filled in as your own honest self-assessment, and its submission and Administrative Portal [DEALBREAKER] items are accurate. A checked item elsewhere that doesn't work costs you exactly what the Honesty Clause and the Dealbreaker section say, and no more. It does not drop you to zero._
 
 ### 40-Level Bundle: Core Administrative Functionality
 

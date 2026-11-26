@@ -16,6 +16,8 @@ Before you fill this in, read the **Honesty Clause** in the Marking Scheme. An u
 
 Any entry marked as **[DEALBREAKER]** must be checked for your Project submission to be marked.
 
+_[2026-11-27] This sentence applies to the three **[DEALBREAKER]** items directly below it (your SQL scripts, the build, and this checklist), because without them I can't mark anything. If one of those three is true but you forgot to check it, I'll still mark your Project. Check them anyway. Every other [DEALBREAKER] item works the way the Marking Scheme describes: if it isn't true, leave it unchecked and I'll keep marking; if you check it and it turns out to be false, I stop. If you didn't reach the public-facing app, leave its dealbreakers unchecked._
+
 - [ ] `database/schema.sql` and `database/seed.sql` are both committed to my repository. **[DEALBREAKER]**
 - [ ] `php database/build.php` runs cleanly from a fresh clone and produces a working database. **[DEALBREAKER]**
 - [ ] `database/app.db` is **not** committed to my repository.
